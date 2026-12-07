@@ -75,6 +75,10 @@ An AI-powered Data Analyst Agent built using n8n. It connects with Google Sheets
 - `AI_Agent_GitHub_Ready.json` – n8n workflow.
 - `README.md` – Project documentation.
 
+## Project Demo
+
+[Watch AI Data Analyst Agent Demo](AI_Data_Analyst_Agent_Demo.mp4)
+
 ## Author
 
 **Varun Singh**
